@@ -1,0 +1,23 @@
+# Captured traffic and sensitive data
+*.pcap
+*.pcapng
+*.cap
+.env
+.env.*
+!.env.example
+secrets.h
+
+# Build artifacts
+build/
+*.bin
+*.elf
+*.hex
+*.map
+*.o
+*.a
+
+# Machine-local settings
+.vscode/
+.idea/
+.DS_Store
+*~
